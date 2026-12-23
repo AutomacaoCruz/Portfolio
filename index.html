@@ -28,6 +28,10 @@
   <meta property="og:description" content="Transformamos processos manuais em sistemas que trabalham sozinhos. Automações sob medida para atendimento, controle de estoque, vendas e inteligência de dados." />
   <meta property="og:locale" content="pt_BR" />
   <meta property="og:site_name" content="Automações Cruz" />
+  <meta property="og:image" content="https://automacoescruzrj.com.br/imagens/og_automacoes_cruz.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Automações Cruz — Chatbots para WhatsApp, IA e Automação de Processos" />
 
   <!-- =========================================================
        TWITTER CARD METADATA
@@ -35,6 +39,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Automações Cruz | Chatbots para WhatsApp, IA e Automação de Processos" />
   <meta name="twitter:description" content="Automações sob medida para atendimento, controle de estoque via WhatsApp + IA, dashboards e web scraping." />
+  <meta name="twitter:image" content="https://automacoescruzrj.com.br/imagens/og_automacoes_cruz.jpg" />
 
   <!-- =========================================================
        DADOS ESTRUTURADOS SCHEMA.ORG (JSON-LD)
@@ -50,7 +55,10 @@
     "founder": {
       "@type": "Person",
       "name": "Gabriel Vieira da Cruz",
-      "jobTitle": "Cientista de Dados Sênior e Fundador"
+      "jobTitle": "Cientista de Dados Sênior e Fundador",
+      "sameAs": [
+        "https://www.linkedin.com/in/gabriel-vieira-31a029158"
+      ]
     },
     "areaServed": {
       "@type": "Place",
@@ -169,6 +177,7 @@
             href="https://wa.me/5521978814554?text=Ol%C3%A1!%20Gostaria%20de%20um%20diagn%C3%B3stico%20gratuito%20sobre%20automa%C3%A7%C3%A3o%20para%20o%20meu%20neg%C3%B3cio."
             target="_blank"
             rel="noopener noreferrer"
+            data-track="whatsapp_nav"
             class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold text-sm transition-all shadow-lg shadow-emerald-500/20 hover:shadow-emerald-500/35"
           >
             <span>Diagnóstico gratuito</span>
@@ -260,6 +269,7 @@
               href="https://wa.me/5521978814554?text=Ol%C3%A1!%20Gostaria%20de%20um%20diagn%C3%B3stico%20gratuito%20sobre%20automa%C3%A7%C3%A3o%20para%20o%20meu%20neg%C3%B3cio."
               target="_blank"
               rel="noopener noreferrer"
+              data-track="whatsapp_hero"
               class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-base transition-all shadow-xl shadow-emerald-500/20 hover:shadow-emerald-500/35 hover:-translate-y-0.5"
             >
               <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -343,8 +353,8 @@
 
           <div class="mt-8 pt-6 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div class="flex items-center gap-4">
-              <div class="w-12 h-12 rounded-2xl bg-slate-950 text-cyan-400 font-display font-bold text-sm flex items-center justify-center shrink-0">
-                DN
+              <div class="w-14 h-14 rounded-2xl bg-white border border-slate-200 p-1.5 flex items-center justify-center shrink-0 shadow-sm">
+                <img src="imagens/logo-imobiliaria.png" alt="Logo Marcos Rodrigues Imóveis" class="w-full h-full object-contain" />
               </div>
               <div>
                 <div class="font-display font-bold text-slate-950 text-base">Diego Neves</div>
@@ -470,11 +480,19 @@
 
                 <!-- Vídeo de demonstração -->
                 <div class="lg:col-span-6">
-                  <div class="aspect-video w-full rounded-xl bg-slate-900 overflow-hidden shadow-md ring-1 ring-slate-900/10">
-                    <video controls preload="none" playsinline poster="imagens/capa_chatbot.jpg" class="w-full h-full object-cover rounded-xl bg-slate-900">
+                  <div class="relative group/video aspect-video w-full rounded-xl bg-slate-900 overflow-hidden shadow-md ring-1 ring-slate-900/10">
+                    <video preload="none" playsinline poster="imagens/capa_chatbot.jpg" data-video-name="chatbot" class="w-full h-full object-cover rounded-xl bg-slate-900">
                       <source src="imagens/demonstracao_chatbot.mp4" type="video/mp4">
                       Seu navegador não suporta a reprodução de vídeo.
                     </video>
+                    <button type="button" class="video-play-overlay absolute inset-0 z-10 flex items-center justify-center bg-slate-950/25 hover:bg-slate-950/15 transition-colors cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400" aria-label="Reproduzir vídeo de demonstração: Atendimento imobiliário no WhatsApp">
+                      <span class="inline-flex items-center gap-2.5 px-5 py-3 rounded-full bg-slate-950/85 backdrop-blur-sm border border-emerald-400/50 text-white font-semibold text-sm shadow-xl transition-transform duration-200 group-hover/video:scale-105">
+                        <span class="w-7 h-7 rounded-full bg-emerald-500 text-slate-950 flex items-center justify-center shrink-0">
+                          <svg class="w-3.5 h-3.5 ml-0.5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                        </span>
+                        <span>Assistir demonstração</span>
+                      </span>
+                    </button>
                   </div>
                 </div>
 
@@ -577,11 +595,19 @@
 
                 <!-- Vídeo de demonstração -->
                 <div class="lg:col-span-6">
-                  <div class="aspect-video w-full rounded-xl bg-slate-900 overflow-hidden shadow-md ring-1 ring-slate-900/10">
-                    <video controls preload="none" playsinline poster="imagens/capa_estoque.jpg" class="w-full h-full object-cover rounded-xl bg-slate-900">
+                  <div class="relative group/video aspect-video w-full rounded-xl bg-slate-900 overflow-hidden shadow-md ring-1 ring-slate-900/10">
+                    <video preload="none" playsinline poster="imagens/capa_estoque.jpg" data-video-name="estoque" class="w-full h-full object-cover rounded-xl bg-slate-900">
                       <source src="imagens/demonstracao_robo_estoque.mp4" type="video/mp4">
                       Seu navegador não suporta a reprodução de vídeo.
                     </video>
+                    <button type="button" class="video-play-overlay absolute inset-0 z-10 flex items-center justify-center bg-slate-950/25 hover:bg-slate-950/15 transition-colors cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400" aria-label="Reproduzir vídeo de demonstração: Controle de estoque por WhatsApp com IA">
+                      <span class="inline-flex items-center gap-2.5 px-5 py-3 rounded-full bg-slate-950/85 backdrop-blur-sm border border-cyan-400/50 text-white font-semibold text-sm shadow-xl transition-transform duration-200 group-hover/video:scale-105">
+                        <span class="w-7 h-7 rounded-full bg-cyan-400 text-slate-950 flex items-center justify-center shrink-0">
+                          <svg class="w-3.5 h-3.5 ml-0.5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                        </span>
+                        <span>Assistir demonstração</span>
+                      </span>
+                    </button>
                   </div>
                 </div>
 
@@ -683,7 +709,7 @@
           </article>
 
           <!-- =====================================================
-               PROJETO 3 — 03 • PRODUTO PRÓPRIO (INTELIGÊNCIA DE DADOS)
+               PROJETO 3 — 03 • PRODUTO PRÓPRIO (RADAR DE PROMOÇÕES)
                ===================================================== -->
           <article id="projeto-3" class="rounded-3xl bg-white border border-slate-200 shadow-sm hover:shadow-xl hover:shadow-slate-900/[0.04] transition-shadow overflow-hidden">
             <div class="p-6 sm:p-8 lg:p-10">
@@ -691,40 +717,75 @@
 
                 <!-- Vídeo de demonstração -->
                 <div class="lg:col-span-6">
-                  <div class="aspect-video w-full rounded-xl bg-slate-900 overflow-hidden shadow-md ring-1 ring-slate-900/10">
-                    <video controls preload="none" playsinline poster="imagens/capa_mercado_livre.jpg" class="w-full h-full object-cover rounded-xl bg-slate-900">
+                  <div class="relative group/video aspect-video w-full rounded-xl bg-slate-900 overflow-hidden shadow-md ring-1 ring-slate-900/10">
+                    <video preload="none" playsinline poster="imagens/capa_mercado_livre.jpg" data-video-name="radar_promocoes" class="w-full h-full object-cover rounded-xl bg-slate-900">
                       <source src="imagens/demonstracao_mercado_livre.mp4" type="video/mp4">
                       Seu navegador não suporta a reprodução de vídeo.
                     </video>
+                    <button type="button" class="video-play-overlay absolute inset-0 z-10 flex items-center justify-center bg-slate-950/20 hover:bg-slate-950/10 transition-colors cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-400" aria-label="Reproduzir vídeo de demonstração: Radar de Promoções">
+                      <span class="inline-flex items-center gap-2.5 px-5 py-3 rounded-full bg-slate-950/85 backdrop-blur-sm border border-blue-400/60 text-white font-semibold text-sm shadow-xl transition-transform duration-200 group-hover/video:scale-105">
+                        <span class="w-7 h-7 rounded-full bg-blue-500 text-white flex items-center justify-center shrink-0">
+                          <svg class="w-3.5 h-3.5 ml-0.5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                        </span>
+                        <span>Assistir demonstração (1:12)</span>
+                      </span>
+                    </button>
                   </div>
                 </div>
 
                 <!-- Informações do Projeto -->
                 <div class="lg:col-span-6">
                   <div class="flex flex-wrap items-center gap-2.5">
-                    <span class="text-xs font-bold tracking-wider uppercase text-slate-500">03 • PRODUTO PRÓPRIO</span>
+                    <span class="text-xs font-bold tracking-wider uppercase text-slate-500">03 • PRODUTO PRÓPRIO (SAAS NO AR)</span>
                     <span class="px-3 py-1 rounded-full bg-blue-100 text-blue-800 text-xs font-bold tracking-wide uppercase">
-                      INTELIGÊNCIA DE DADOS
+                      INTELIGÊNCIA DE DADOS &amp; AFILIADOS
                     </span>
                   </div>
 
                   <h3 class="mt-3 font-display font-bold text-2xl sm:text-3xl text-slate-950 leading-tight">
-                    Monitoramento Automático de Preços e Inteligência Comercial
+                    Radar de Promoções — Monitoramento de Preços e Inteligência Comercial
                   </h3>
 
                   <p class="mt-3 text-slate-600 leading-relaxed">
-                    Demonstração aplicada no Radar de Promoções: pipeline diário de coleta web, tratamento de dados e dashboard interativo para identificar oportunidades — mesma arquitetura aplicável para monitoramento de concorrentes e preços no varejo e e-commerce.
+                    Plataforma SaaS própria no ar que monitora diariamente milhares de ofertas no Mercado Livre com histórico real de preços (separando quedas verdadeiras de “metade do dobro”), monta lotes para grupos de WhatsApp e Telegram e dispara alertas automáticos. A mesma arquitetura é aplicada sob medida para empresas monitorarem concorrentes e preços no varejo e e-commerce.
                   </p>
 
                   <!-- Caixa de Métrica em Destaque -->
                   <div class="mt-6 rounded-2xl bg-blue-50/70 border border-blue-200 p-5 flex items-center gap-5">
                     <div class="font-display font-extrabold text-3xl sm:text-4xl text-blue-700 shrink-0">
-                      1.208+
+                      5.130+
                     </div>
                     <div class="text-sm text-slate-700 leading-snug">
-                      <strong class="block text-slate-950 font-bold text-base">produtos</strong>
-                      coletados, processados e analisados automaticamente
+                      <strong class="block text-slate-950 font-bold text-base">ofertas monitoradas diariamente</strong>
+                      em 14 categorias, com histórico real de preços e disparo automático
                     </div>
+                  </div>
+
+                  <!-- Botões de Ação (SaaS + B2B) -->
+                  <div class="mt-5 flex flex-wrap gap-3">
+                    <a
+                      href="https://radar.automacoescruzrj.com.br"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      data-track="radar_cta"
+                      class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm transition-all shadow-md shadow-blue-600/20 hover:shadow-blue-600/35"
+                    >
+                      <span>Testar o Radar grátis (7 dias)</span>
+                      <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                        <polyline points="15 3 21 3 21 9" />
+                        <line x1="10" x2="21" y1="14" y2="3" />
+                      </svg>
+                    </a>
+                    <a
+                      href="https://wa.me/5521978814554?text=Ol%C3%A1!%20Vi%20o%20Radar%20de%20Promo%C3%A7%C3%B5es%20no%20site%20e%20gostaria%20de%20saber%20sobre%20monitoramento%20de%20pre%C3%A7os%20e%20concorrentes%20para%20a%20minha%20empresa."
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      data-track="whatsapp_projeto_3"
+                      class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-white hover:bg-slate-50 border border-slate-300 text-slate-800 font-semibold text-sm transition-colors"
+                    >
+                      <span>Quero para minha empresa</span>
+                    </a>
                   </div>
                 </div>
               </div>
@@ -732,56 +793,95 @@
               <!-- Fluxo Visual do Processo -->
               <div class="mt-8 pt-6 border-t border-slate-100">
                 <p class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">Da coleta à ação comercial</p>
-                <div class="flex flex-wrap items-center gap-2 text-xs sm:text-sm font-medium">
-                  <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-slate-800">Web</span>
+                <div class="flex flex-wrap items-center gap-1.5 sm:gap-2 text-xs sm:text-sm font-medium">
+                  <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-slate-800">Coleta diária</span>
                   <span class="text-slate-400" aria-hidden="true">→</span>
-                  <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-slate-800">Coleta automática</span>
+                  <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-slate-800">Histórico</span>
                   <span class="text-slate-400" aria-hidden="true">→</span>
-                  <span class="px-3 py-1.5 rounded-lg bg-blue-50 border border-blue-200 text-blue-800 font-semibold">Processamento</span>
+                  <span class="px-3 py-1.5 rounded-lg bg-blue-50 border border-blue-200 text-blue-800 font-semibold">Desconto real</span>
                   <span class="text-slate-400" aria-hidden="true">→</span>
-                  <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-slate-800">Base de dados</span>
+                  <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-slate-800">Dashboard &amp; Monitor</span>
                   <span class="text-slate-400" aria-hidden="true">→</span>
-                  <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-slate-800">Dashboard</span>
+                  <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-slate-800">WhatsApp / Telegram</span>
                   <span class="text-slate-400" aria-hidden="true">→</span>
-                  <span class="px-3 py-1.5 rounded-lg bg-slate-950 text-white">Ação comercial</span>
+                  <span class="px-3 py-1.5 rounded-lg bg-slate-950 text-white">Decisão ou venda</span>
                 </div>
               </div>
 
-              <!-- Detalhes Expansíveis -->
+              <!-- Detalhes Expansíveis + Galeria de Telas -->
               <details class="group mt-6 rounded-2xl bg-slate-50/80 border border-slate-200 overflow-hidden">
                 <summary class="flex items-center justify-between gap-4 px-5 py-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden text-sm font-semibold text-slate-800 hover:bg-slate-100/80 transition-colors select-none">
-                  <span>Ver aplicações empresariais e arquitetura</span>
+                  <span>Ver telas do sistema, aplicações empresariais e arquitetura</span>
                   <svg class="w-5 h-5 text-slate-500 transition-transform duration-200 group-open:rotate-180 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="m6 9 6 6 6-6" />
                   </svg>
                 </summary>
-                <div class="px-5 pb-6 pt-4 border-t border-slate-200/80 grid grid-cols-1 md:grid-cols-3 gap-6 text-sm text-slate-600 leading-relaxed bg-white">
-                  <div>
-                    <h4 class="font-display font-bold text-slate-950 mb-2">Aplicações empresariais</h4>
-                    <ul class="space-y-1.5 list-disc list-inside">
-                      <li>Monitoramento automático de preços em marketplaces;</li>
-                      <li>Acompanhamento contínuo de concorrentes;</li>
-                      <li>Relatórios gerenciais automatizados;</li>
-                      <li>Alertas de variação de preço e ruptura de estoque.</li>
-                    </ul>
+                <div class="px-5 pb-6 pt-5 border-t border-slate-200/80 bg-white">
+                  <!-- Galeria de Prints em HD -->
+                  <div class="mb-6 pb-6 border-b border-slate-200/80">
+                    <p class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">Telas reais do sistema (clique para ampliar)</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                      <button type="button" data-lightbox-src="imagens/radar_dashboard.jpg" data-lightbox-caption="Dashboard principal com KPIs diários, categorias e top ofertas" class="group/thumb text-left rounded-xl overflow-hidden border border-slate-200 bg-slate-50 hover:border-blue-400 hover:shadow-md transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">
+                        <div class="aspect-video overflow-hidden bg-slate-100">
+                          <img src="imagens/radar_dashboard.jpg" alt="Dashboard e KPIs do Radar de Promoções" loading="lazy" class="w-full h-full object-cover object-top group-hover/thumb:scale-105 transition-transform duration-200" />
+                        </div>
+                        <div class="px-3 py-2 text-xs font-semibold text-slate-700">Dashboard e KPIs</div>
+                      </button>
+                      <button type="button" data-lightbox-src="imagens/radar_catalogo.jpg" data-lightbox-caption="Catálogo Inteligente filtrado pela maior queda real frente ao histórico" class="group/thumb text-left rounded-xl overflow-hidden border border-slate-200 bg-slate-50 hover:border-blue-400 hover:shadow-md transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">
+                        <div class="aspect-video overflow-hidden bg-slate-100">
+                          <img src="imagens/radar_catalogo.jpg" alt="Catálogo com histórico real de preços" loading="lazy" class="w-full h-full object-cover object-top group-hover/thumb:scale-105 transition-transform duration-200" />
+                        </div>
+                        <div class="px-3 py-2 text-xs font-semibold text-slate-700">Catálogo com histórico real</div>
+                      </button>
+                      <button type="button" data-lightbox-src="imagens/radar_afiliado.jpg" data-lightbox-caption="Painel do Afiliado gerando lotes de 30 ofertas sem repetição por 14 dias" class="group/thumb text-left rounded-xl overflow-hidden border border-slate-200 bg-slate-50 hover:border-blue-400 hover:shadow-md transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">
+                        <div class="aspect-video overflow-hidden bg-slate-100">
+                          <img src="imagens/radar_afiliado.jpg" alt="Painel do Afiliado — lotes de 30 ofertas" loading="lazy" class="w-full h-full object-cover object-top group-hover/thumb:scale-105 transition-transform duration-200" />
+                        </div>
+                        <div class="px-3 py-2 text-xs font-semibold text-slate-700">Painel do Afiliado — lotes de 30</div>
+                      </button>
+                      <button type="button" data-lightbox-src="imagens/radar_monitor.jpg" data-lightbox-caption="Monitor de Preços com alertas automáticos por e-mail ou Telegram" class="group/thumb text-left rounded-xl overflow-hidden border border-slate-200 bg-slate-50 hover:border-blue-400 hover:shadow-md transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">
+                        <div class="aspect-video overflow-hidden bg-slate-100">
+                          <img src="imagens/radar_monitor.jpg" alt="Monitor de Preços e alertas automáticos" loading="lazy" class="w-full h-full object-cover object-top group-hover/thumb:scale-105 transition-transform duration-200" />
+                        </div>
+                        <div class="px-3 py-2 text-xs font-semibold text-slate-700">Monitor de Preços e alertas</div>
+                      </button>
+                    </div>
                   </div>
-                  <div>
-                    <h4 class="font-display font-bold text-slate-950 mb-2">O que o painel entrega</h4>
-                    <p>
-                      Visão consolidada por categoria, ranking de oportunidades, filtros avançados e base atualizada diariamente sem necessidade de pesquisa manual em sites ou planilhas.
-                    </p>
-                  </div>
-                  <div>
-                    <h4 class="font-display font-bold text-slate-950 mb-2">Arquitetura e stack</h4>
-                    <p class="mb-3">
-                      Pipeline completo ponta a ponta: robôs de extração agendados, tratamento estatístico e visualização interativa para tomada de decisão comercial.
-                    </p>
-                    <div class="flex flex-wrap gap-1.5">
-                      <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-800 text-xs font-medium">Python</span>
-                      <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-800 text-xs font-medium">R</span>
-                      <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-800 text-xs font-medium">Shiny</span>
-                      <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-800 text-xs font-medium">Web Scraping</span>
-                      <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-800 text-xs font-medium">Google Sheets</span>
+
+                  <!-- 3 Colunas de Detalhes -->
+                  <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-sm text-slate-600 leading-relaxed">
+                    <div>
+                      <h4 class="font-display font-bold text-slate-950 mb-2">O que o Radar entrega hoje</h4>
+                      <ul class="space-y-1.5 list-disc list-inside">
+                        <li>Histórico real de preços contra falsos descontos (“metade do dobro”);</li>
+                        <li>Painel do Afiliado com lotes de 30 ofertas e anti-repetição de 14 dias;</li>
+                        <li>Disparo automático no WhatsApp Web via extensão Chrome (Disparador VIP) ou bot no Telegram;</li>
+                        <li>Monitor de Preços com alertas por e-mail ou Telegram.</li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h4 class="font-display font-bold text-slate-950 mb-2">Aplicações sob medida para empresas</h4>
+                      <ul class="space-y-1.5 list-disc list-inside">
+                        <li>Monitoramento de preços em marketplaces;</li>
+                        <li>Acompanhamento contínuo de concorrentes;</li>
+                        <li>Detecção de variações fora do padrão e ruptura de estoque;</li>
+                        <li>Relatórios gerenciais automáticos e painéis dedicados.</li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h4 class="font-display font-bold text-slate-950 mb-2">Arquitetura e stack</h4>
+                      <p class="mb-3">
+                        Backend em Python + FastAPI, frontend responsivo em Tailwind CSS, web scraping diário com histórico, extensão Chrome para WhatsApp Web, integração com Telegram/Google Sheets e deploy contínuo no Render.
+                      </p>
+                      <div class="flex flex-wrap gap-1.5">
+                        <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-800 text-xs font-medium">Python</span>
+                        <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-800 text-xs font-medium">FastAPI</span>
+                        <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-800 text-xs font-medium">Tailwind CSS</span>
+                        <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-800 text-xs font-medium">Web Scraping</span>
+                        <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-800 text-xs font-medium">Extensão Chrome</span>
+                        <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-800 text-xs font-medium">WhatsApp / Telegram</span>
+                        <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-800 text-xs font-medium">Render</span>
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -890,6 +990,21 @@
               Estatístico formado pela Universidade Federal Fluminense (UFF), com atuação focada em Ciência de Dados, automação de processos, Inteligência Artificial, APIs e construção de sistemas práticos. A Automações Cruz nasceu para levar engenharia de dados e automação de alto nível — antes restritas a grandes corporações — para empresas que precisam ganhar escala e eficiência no dia a dia.
             </p>
 
+            <div class="mt-6">
+              <a
+                href="https://www.linkedin.com/in/gabriel-vieira-31a029158"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-track="linkedin_sobre"
+                class="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-white hover:bg-blue-50 border border-slate-200 hover:border-blue-300 text-slate-800 hover:text-blue-700 font-semibold text-sm transition-colors shadow-sm"
+              >
+                <svg class="w-4 h-4 fill-current text-[#0A66C2] shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                </svg>
+                <span>Conectar no LinkedIn</span>
+              </a>
+            </div>
+
             <!-- Tech Stack Pills -->
             <div class="mt-8">
               <p class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">Tecnologias utilizadas nos projetos</p>
@@ -897,11 +1012,15 @@
                 <span class="px-3.5 py-1.5 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-medium text-slate-800 shadow-sm">WhatsApp Business API</span>
                 <span class="px-3.5 py-1.5 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-medium text-slate-800 shadow-sm">Inteligência Artificial (Gemini)</span>
                 <span class="px-3.5 py-1.5 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-medium text-slate-800 shadow-sm">Python</span>
+                <span class="px-3.5 py-1.5 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-medium text-slate-800 shadow-sm">FastAPI</span>
+                <span class="px-3.5 py-1.5 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-medium text-slate-800 shadow-sm">Tailwind CSS</span>
                 <span class="px-3.5 py-1.5 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-medium text-slate-800 shadow-sm">R</span>
                 <span class="px-3.5 py-1.5 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-medium text-slate-800 shadow-sm">Plumber</span>
                 <span class="px-3.5 py-1.5 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-medium text-slate-800 shadow-sm">Shiny</span>
                 <span class="px-3.5 py-1.5 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-medium text-slate-800 shadow-sm">APIs &amp; Webhooks</span>
                 <span class="px-3.5 py-1.5 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-medium text-slate-800 shadow-sm">Web Scraping</span>
+                <span class="px-3.5 py-1.5 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-medium text-slate-800 shadow-sm">Extensões Chrome</span>
+                <span class="px-3.5 py-1.5 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-medium text-slate-800 shadow-sm">Telegram</span>
                 <span class="px-3.5 py-1.5 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-medium text-slate-800 shadow-sm">Google Sheets</span>
                 <span class="px-3.5 py-1.5 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-medium text-slate-800 shadow-sm">Dashboards</span>
                 <span class="px-3.5 py-1.5 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-medium text-slate-800 shadow-sm">Docker</span>
@@ -936,6 +1055,7 @@
                 href="https://wa.me/5521978814554?text=Ol%C3%A1!%20Gostaria%20de%20um%20diagn%C3%B3stico%20gratuito%20sobre%20automa%C3%A7%C3%A3o%20para%20o%20meu%20neg%C3%B3cio."
                 target="_blank"
                 rel="noopener noreferrer"
+                data-track="whatsapp_cta_final"
                 class="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-base sm:text-lg transition-all shadow-xl shadow-emerald-500/25 hover:shadow-emerald-500/40 hover:-translate-y-0.5"
               >
                 <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -1011,9 +1131,28 @@
           <a href="#como-funciona" class="hover:text-white transition-colors">Como funciona</a>
           <a href="#sobre" class="hover:text-white transition-colors">Sobre</a>
           <a
+            href="https://radar.automacoescruzrj.com.br"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-track="radar_footer"
+            class="text-cyan-400 hover:text-cyan-300 transition-colors"
+          >
+            Radar de Promoções
+          </a>
+          <a
+            href="https://www.linkedin.com/in/gabriel-vieira-31a029158"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-track="linkedin_footer"
+            class="hover:text-white transition-colors"
+          >
+            LinkedIn
+          </a>
+          <a
             href="https://wa.me/5521978814554?text=Ol%C3%A1!%20Gostaria%20de%20um%20diagn%C3%B3stico%20gratuito%20sobre%20automa%C3%A7%C3%A3o%20para%20o%20meu%20neg%C3%B3cio."
             target="_blank"
             rel="noopener noreferrer"
+            data-track="whatsapp_footer"
             class="font-semibold text-emerald-400 hover:text-emerald-300 transition-colors"
           >
             WhatsApp
@@ -1037,6 +1176,7 @@
     href="https://wa.me/5521978814554?text=Ol%C3%A1!%20Gostaria%20de%20um%20diagn%C3%B3stico%20gratuito%20sobre%20automa%C3%A7%C3%A3o%20para%20o%20meu%20neg%C3%B3cio."
     target="_blank"
     rel="noopener noreferrer"
+    data-track="whatsapp_float"
     aria-label="Falar com a Automações Cruz no WhatsApp"
     class="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2.5 px-4 py-3 rounded-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold text-sm shadow-lg shadow-emerald-600/30 hover:shadow-emerald-500/45 transition-all hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-300"
   >
@@ -1047,13 +1187,53 @@
   </a>
 
   <!-- =========================================================
-       JAVASCRIPT MÍNIMO PARA MENU MOBILE E ACESSIBILIDADE
+       11. MODAL LIGHTBOX PARA PRINTS DA GALERIA
+       ========================================================= -->
+  <div
+    id="lightbox-modal"
+    class="hidden fixed inset-0 z-50 flex items-center justify-center bg-slate-950/90 backdrop-blur-sm p-4 sm:p-6"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-caption"
+  >
+    <div class="relative w-full max-w-5xl">
+      <button
+        id="lightbox-close"
+        type="button"
+        aria-label="Fechar visualização da imagem"
+        class="absolute -top-12 right-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white text-sm font-medium transition-colors cursor-pointer"
+      >
+        <span>Fechar</span>
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18" /><path d="m6 6 12 12" />
+        </svg>
+      </button>
+      <div class="rounded-2xl overflow-hidden bg-slate-900 border border-slate-700/80 shadow-2xl">
+        <img id="lightbox-img" src="" alt="" class="w-full h-auto max-h-[78vh] object-contain bg-slate-950" />
+        <div id="lightbox-caption" class="px-5 py-3 text-sm text-slate-200 border-t border-slate-800 bg-slate-900/95"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       JAVASCRIPT MÍNIMO: MENU, VÍDEOS, LIGHTBOX E GA4
        ========================================================= -->
   <script>
     (function () {
       'use strict';
 
+      function trackEvent(eventName, params) {
+        try {
+          if (typeof window.gtag === 'function') {
+            window.gtag('event', eventName, params || {});
+          }
+        } catch (err) {
+          /* ignore analytics errors */
+        }
+      }
+
       try {
+        // Menu mobile
         const menuBtn = document.getElementById('mobile-menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
         const iconOpen = document.getElementById('icon-menu-open');
@@ -1076,21 +1256,112 @@
           });
         }
 
-        // Fecha o menu ao clicar em qualquer link interno
         navLinks.forEach(function (link) {
           link.addEventListener('click', function () {
             toggleMenu(false);
           });
         });
 
-        // Fecha o menu ao pressionar Escape
+        // Overlay de play nos vídeos + evento GA4 play_video
+        const videoOverlays = document.querySelectorAll('.video-play-overlay');
+        const trackedVideos = new Set();
+
+        videoOverlays.forEach(function (btn) {
+          const wrapper = btn.closest('.group\\/video') || btn.parentElement;
+          const video = wrapper ? wrapper.querySelector('video') : null;
+          if (!video) return;
+
+          btn.addEventListener('click', function () {
+            btn.classList.add('hidden');
+            video.setAttribute('controls', '');
+            const playPromise = video.play();
+            if (playPromise && typeof playPromise.catch === 'function') {
+              playPromise.catch(function () {
+                video.removeAttribute('controls');
+                btn.classList.remove('hidden');
+              });
+            }
+          });
+
+          video.addEventListener('play', function () {
+            video.setAttribute('controls', '');
+            btn.classList.add('hidden');
+            const vName = video.getAttribute('data-video-name') || 'video';
+            if (!trackedVideos.has(vName)) {
+              trackedVideos.add(vName);
+              trackEvent('play_video', { video_name: vName });
+            }
+          });
+        });
+
+        // Lightbox para galeria do Radar de Promoções
+        const lightbox = document.getElementById('lightbox-modal');
+        const lightboxImg = document.getElementById('lightbox-img');
+        const lightboxCaption = document.getElementById('lightbox-caption');
+        const lightboxClose = document.getElementById('lightbox-close');
+        const thumbButtons = document.querySelectorAll('[data-lightbox-src]');
+
+        function openLightbox(src, caption, alt) {
+          if (!lightbox || !lightboxImg || !lightboxCaption) return;
+          lightboxImg.src = src;
+          lightboxImg.alt = alt || caption || 'Tela do sistema';
+          lightboxCaption.textContent = caption || '';
+          lightbox.classList.remove('hidden');
+          document.body.classList.add('overflow-hidden');
+          trackEvent('open_gallery_image', { image_src: src });
+        }
+
+        function closeLightbox() {
+          if (!lightbox || !lightboxImg) return;
+          lightbox.classList.add('hidden');
+          lightboxImg.src = '';
+          document.body.classList.remove('overflow-hidden');
+        }
+
+        thumbButtons.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const img = btn.querySelector('img');
+            openLightbox(
+              btn.getAttribute('data-lightbox-src'),
+              btn.getAttribute('data-lightbox-caption'),
+              img ? img.alt : ''
+            );
+          });
+        });
+
+        if (lightboxClose) {
+          lightboxClose.addEventListener('click', closeLightbox);
+        }
+
+        if (lightbox) {
+          lightbox.addEventListener('click', function (event) {
+            if (event.target === lightbox) {
+              closeLightbox();
+            }
+          });
+        }
+
+        // Rastreamento leve de cliques em CTAs (data-track)
+        document.querySelectorAll('[data-track]').forEach(function (el) {
+          el.addEventListener('click', function () {
+            trackEvent('cta_click', {
+              cta_id: el.getAttribute('data-track'),
+              link_url: el.getAttribute('href') || '',
+            });
+          });
+        });
+
+        // Fecha menu mobile ou lightbox com Escape
         document.addEventListener('keydown', function (event) {
-          if (event.key === 'Escape' && mobileMenu && !mobileMenu.classList.contains('hidden')) {
+          if (event.key !== 'Escape') return;
+          if (lightbox && !lightbox.classList.contains('hidden')) {
+            closeLightbox();
+          } else if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
             toggleMenu(false);
           }
         });
       } catch (error) {
-        console.error('Erro ao inicializar a navegação:', error);
+        console.error('Erro ao inicializar a página:', error);
       }
     })();
   </script>
